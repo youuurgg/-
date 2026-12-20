@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Биография и музыка onda andar.">
+  <title>onda andar — биография и музыка</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tracks.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main id="top">
+    <section class="hero">
+      <div class="portrait-wrap">
+        <div class="portrait-placeholder" id="portrait-placeholder" aria-hidden="true">oa<span>✳</span></div>
+        <img class="portrait" id="artist-photo" src="assets/artist.jpg" alt="Фото onda andar" hidden>
+      </div>
+      <div class="hero-copy">
+        <h1 id="artist-name">onda<br><span>andar</span></h1>
+        <div class="hero-bio">
+          <p><strong>Матвейкин Иван</strong> (родился 24 марта 2003 года) — российский рэп-исполнитель, продюсер, звукорежиссёр и графический дизайнер из Санкт-Петербурга. Бывший участник и сооснователь объединения #2016, подписант лейбла TRV.</p>
+          <p>Начал заниматься музыкой в 2019 году как битмейкер под псевдонимом «spikes». С 2020 года выпускал треки под ником ШИПЫ, а 25 октября 2024 года переименовался в ONDA ANDAR. Также имеет сайд-проект type_0.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="music" id="music">
+      <div class="music-heading">
+        <h2 id="music-title">Музыка<span>.</span></h2>
+        <a class="streaming-link" href="https://music.yandex.ru/artist/23147165" target="_blank" rel="noopener noreferrer">
+          Слушать на Яндекс Музыке <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="track-list" id="track-list" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <section class="player" aria-label="Музыкальный плеер">
+    <audio id="audio-player" preload="metadata"></audio>
+    <div class="player-track">
+      <div class="player-cover-wrap">
+          <img id="player-cover" alt="Обложка трека" hidden>
+        <div class="player-cover-placeholder" id="player-cover-placeholder" aria-hidden="true">oa<span>✳</span></div>
+      </div>
+      <div class="player-track-info">
+        <strong id="player-title">Выбери трек</strong>
+        <span class="player-artist">onda andar</span>
+      </div>
+    </div>
+
+    <div class="player-controls">
+      <button class="play-button player-play" id="player-play" type="button" aria-label="Воспроизвести" disabled><span class="play-icon">▶</span></button>
+      <div class="timeline">
+        <span class="time-label" id="current-time">0:00</span>
+        <input id="seek-bar" class="seek-bar" type="range" min="0" max="1000" value="0" aria-label="Позиция воспроизведения" disabled>
+        <span class="time-label" id="duration">0:00</span>
+      </div>
+    </div>
+
+    <div class="player-options">
+      <div class="volume-control">
+        <span aria-hidden="true">◖</span>
+        <input id="volume-bar" class="volume-bar" type="range" min="0" max="1" step="0.01" value="0.2" aria-label="Громкость">
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
